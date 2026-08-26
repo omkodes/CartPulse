@@ -1,6 +1,6 @@
-# 🛒 CartPulse AI - Frontend
+# 🛒 CartPulse AI
 
-CartPulse AI is a next-generation conversational commerce agent that allows users to shop, add to cart, and checkout seamlessly—all through natural language.
+CartPulse AI is a next-generation conversational commerce agent that allows users to shop, add to cart, and checkout seamlessly, all through natural language.
 
 Built for the future of frictionless e-commerce, this Flutter application interfaces directly with the CartPulse AI Backend to provide a seamless chat UI, an intelligent guardrail system, visual reasoning timelines, and instant Razorpay checkouts.
 
@@ -46,7 +46,7 @@ To run this project locally:
 ## 🔌 Connecting to the Backend
 The frontend is designed to interface with the CartPulse AI Backend, which powers the AI logic, guardrails, and Razorpay signature verifications.
 
-**🔗 Backend Repository:** [CartPulse-backend (omkodes/CartPulse-backend)](https://github.com/omkodes/CartPulse-backend)
+**🔗 Backend Repository:** [CartPulse-backend](https://github.com/omkodes/CartPulse-backend)
 
 ### Backend Architecture:
 * **Node.js & Express**: Fast and scalable REST API.

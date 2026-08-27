@@ -48,6 +48,9 @@ The frontend is designed to interface with the CartPulse AI Backend, which power
 
 **🔗 Backend Repository:** [CartPulse-backend](https://github.com/omkodes/CartPulse-backend)
 
+> **⚠️ Important Note regarding Backend Hosting:** 
+> The live CartPulse backend is currently deployed using Render's Free tier. Due to the nature of this free tier, the server spins down after periods of inactivity. **When you first launch the app or send your first message, it may take up to 50–60 seconds for the backend to "wake up" (cold start).** Please be patient during this initial request! Subsequent requests will be fast.
+
 ### Backend Architecture:
 * **Node.js & Express**: Fast and scalable REST API.
 * **Google Gemini AI**: Powers the intent classification, context retention, and reasoning.

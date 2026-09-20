@@ -61,6 +61,3 @@ The frontend is currently configured to talk to the live deployed backend. If yo
 ```dart
 static const String baseUrl = 'http://localhost:3000/api'; // Or your local IP for mobile
 ```
-
-## 🏆 Hackathon Submission
-This project demonstrates the power of Agentic Workflows in e-commerce, proving that shopping can be entirely intent-driven, completely safe (via guardrails), and transparent to the user.
